@@ -1,5 +1,6 @@
 
 ### ディレクトリ構造
+```
 EmoCare/
 ├── backend/  # Django REST Framework
 │   ├── manage.py
@@ -20,3 +21,4 @@ EmoCare/
 │   └── js/
 │       └── main.js
 └── README.md
+```
